@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Electric Dreams</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Bootstrap 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+    /* Top bar */
+.top-bar{
+    border-bottom:1px solid #eee;
+    padding:8px 0;
+}
+.btn-orange{
+    background:#f26522;
+    color:#fff;
+    border-radius:20px;
+    padding:5px 15px;
+    font-size:13px;
+}
+
+/* Navbar */
+.navbar{
+    background:#f26522;
+}
+.navbar .nav-link{
+    color:#fff !important;
+    font-size:14px;
+}
+.search-box{
+    width:250px;
+    border-radius:20px;
+    font-size:14px;
+}
+
+/* ---------- GLOBAL ---------- */
+body{
+  font-family: Arial, sans-serif;
+  background:#f8f9fa;
+}
+
+/* ---------- NAVBAR ---------- */
+.search-box{
+  max-width:280px;
+}
+
+/* ---------- HERO ---------- */
+.hero{
+  background:#fff;
+  color:#fff;
+  padding:60px 0;
+}
+.hero-card{
+  background:#1e1e1e;
+  padding:20px;
+  border-radius:10px;
+  max-width:700px;
+  margin:auto;
+}
+
+/* ---------- OUR SERVICES (HORIZONTAL SCROLL) ---------- */
+.services-wrapper{
+  position:relative;
+}
+.services-scroll{
+  display:flex;
+  gap:20px;
+  overflow-x:auto;
+  scroll-behavior:smooth;
+  padding:10px;
+}
+.services-scroll::-webkit-scrollbar{
+  display:none;
+}
+.service-card{
+  min-width:280px;
+  background:#0d6efd;
+  color:#fff;
+  border-radius:12px;
+  padding:15px;
+}
+.service-card img{
+  width:100%;
+  border-radius:10px;
+  margin-bottom:10px;
+}
+.scroll-btn{
+  position:absolute;
+  top:40%;
+  background:#ff6a00;
+  color:#fff;
+  border:none;
+  width:40px;
+  height:40px;
+  border-radius:50%;
+  z-index:10;
+}
+.scroll-left{left:-15px;}
+.scroll-right{right:-15px;}
+
+/* ---------- STATS ---------- */
+.stats-box{
+  background:#fff;
+  border-radius:10px;
+  padding:20px;
+  text-align:center;
+  box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+/* ---------- STEPS ---------- */
+.step-box{
+  border:1px solid #ddd;
+  background:#fff;
+  padding:20px;
+  border-radius:10px;
+}
+
+/* ---------- CTA ---------- */
+.cta{
+  background:#ff6a00;
+  color:#fff;
+  padding:30px;
+  border-radius:10px;
+}
+
+/* ---------- FOOTER ---------- */
+footer{
+  background:#f26522;
+  color:#fff;
+  padding:40px 0;
+}
+footer ul{
+  list-style:none;
+  padding:0;
+}
+</style>
+</head>
+
+<body>
+<!-- Top Bar -->
+<div class="top-bar">
+  <div class="container d-flex justify-content-end gap-2">
+    <span class="btn btn-orange">Call +91-1234567890</span>
+    <span class="btn btn-outline-danger rounded-pill">Book Now</span>
+  </div>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand text-white fw-bold" href="#">
+      <img src="logo.jpg"> Electric Dreams
+    </a>
+
+    <input class="form-control search-box ms-3" placeholder="Search electricians">
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="emergency.html">Emergency electrician</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link active" href="aws.html">Areas we services</a></li>
+        <li class="nav-item"><a class="nav-link" href="account+cart.html">Account</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Cart</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- NAVBAR 
+<nav class="navbar navbar-expand-lg bg-white shadow-sm py-2">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">⚡ Electric Dreams</a>
+
+    <input class="form-control search-box mx-3" placeholder="Search electricians">
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link">Home</a></li>
+        <li class="nav-item"><a class="nav-link">Services</a></li>
+        <li class="nav-item"><a class="nav-link">Emergency electrician</a></li>
+        <li class="nav-item"><a class="nav-link">About</a></li>
+        <li class="nav-item"><a class="nav-link">Contact</a></li>
+      </ul>
+      <button class="btn btn-warning ms-3 text-white">Call +91 1234567890</button>
+    </div>
+  </div>
+</nav>-->
+
+<!-- HERO -->
+<section class="hero text-center">
+  <img src="ind1.jpg" class="mb-3">
+  <div class="hero-card">
+    <h4>Reliable Electricians You Can Trust</h4>
+    <p>Professional residential & commercial electrical services</p>
+  </div>
+</section>
+
+<!-- OUR SERVICES -->
+<section class="container my-5">
+  <h4 class="fw-bold mb-3">Our Services</h4>
+
+  <div class="services-wrapper">
+    <button class="scroll-btn scroll-left" onclick="scrollServices(-300)">
+      <i class="bi bi-chevron-left"></i>
+    </button>
+
+    <div class="services-scroll" id="services">
+      <div class="service-card">
+        <img src="ind2.jpg">
+        <h6>Electrical Repairs</h6>
+        <p>Fast & reliable repair services.</p>
+      </div>
+
+      <div class="service-card">
+        <img src="ind3.jpg">
+        <h6>Commercial Services</h6>
+        <p>Business & industrial solutions.</p>
+      </div>
+
+      <div class="service-card">
+        <img src="ind4.jpg">
+        <h6>Emergency Electrician</h6>
+        <p>24/7 emergency response.</p>
+      </div>
+
+      <div class="service-card">
+        <img src="ind5.jpg">
+        <h6>Installation</h6>
+        <p>Safe & certified installations.</p>
+      </div>
+
+      <div class="service-card">
+        <img src="ind2.jpg">
+        <h6>Maintenance</h6>
+        <p>Regular electrical maintenance.</p>
+      </div>
+    </div>
+
+    <button class="scroll-btn scroll-right" onclick="scrollServices(300)">
+      <i class="bi bi-chevron-right"></i>
+    </button>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="container my-5">
+  <div class="row g-3">
+    <div class="col-md-3"><div class="stats-box"><h4>24/7</h4><p>Emergency</p></div></div>
+    <div class="col-md-3"><div class="stats-box"><h4>500+</h4><p>Projects</p></div></div>
+    <div class="col-md-3"><div class="stats-box"><h4>100%</h4><p>Certified</p></div></div>
+    <div class="col-md-3"><div class="stats-box"><h4>10+</h4><p>Years</p></div></div>
+  </div>
+</section>
+
+<!-- STEPS -->
+<section class="container my-5">
+  <h4 class="fw-bold mb-3">How It Works</h4>
+  <div class="row g-3">
+    <div class="col-md-4"><div class="step-box">1. Contact Us</div></div>
+    <div class="col-md-4"><div class="step-box">2. Inspection</div></div>
+    <div class="col-md-4"><div class="step-box">3. Job Done</div></div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="container my-5">
+  <div class="cta text-center">
+    <h5>Get in Touch with Electric Dreams</h5>
+    <button class="btn btn-light mt-2">Book Now</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4">
+        <h6>Electric Dreams</h6>
+        <p>Trusted electrical services.</p>
+      </div>
+      <div class="col-md-4">
+        <h6>Services</h6>
+        <ul>
+          <li>Lighting</li>
+          <li>Commercial</li>
+          <li>Emergency</li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h6>Contact</h6>
+        <p>📞 +91 1234567890</p>
+        <p>✉ support@electricdreams.com</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+function scrollServices(value){
+  document.getElementById("services").scrollLeft += value;
+}
+</script>
+
+</body>
+</html>
